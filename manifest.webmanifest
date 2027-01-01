@@ -1,0 +1,1 @@
+{"name": "Бабушкино кино", "short_name": "Моё кино", "start_url": "./", "display": "standalone", "background_color": "#5d1022", "theme_color": "#5d1022", "icons": [{"src": "icon.png", "sizes": "512x512", "type": "image/png"}]}
